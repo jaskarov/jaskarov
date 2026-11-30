@@ -67,11 +67,11 @@ I architect and deliver production-grade software ecosystems from blank canvas t
 
 | Cycle | Architecture Module | Functional Specification | Test Proof | Status |
 | :--- | :--- | :--- | :---: | :---: |
+| 🚀 **Day-334** | [`day_334_exponential_backoff_retry`](autonomous_lab/day_334_exponential_backoff_retry) | Resilient Retry Engine with Full & Decorrelated Jitter | `100% Passed` | ![Passed](https://img.shields.io/badge/pytest-passing-brightgreen?style=flat-square) |
 | 🚀 **Day-333** | [`day_333_circuit_breaker`](autonomous_lab/day_333_circuit_breaker) | Fault-Tolerant Circuit Breaker State Machine | `100% Passed` | ![Passed](https://img.shields.io/badge/pytest-passing-brightgreen?style=flat-square) |
 | 🚀 **Day-332** | [`day_332_hmac_replay_sentinel`](autonomous_lab/day_332_hmac_replay_sentinel) | HMAC-SHA256 Webhook Verifier with Replay Protection | `100% Passed` | ![Passed](https://img.shields.io/badge/pytest-passing-brightgreen?style=flat-square) |
 | 🚀 **Day-331** | [`day_331_lru_ttl_cache`](autonomous_lab/day_331_lru_ttl_cache) | Thread-Safe LRU Cache with Granular TTL Expiration | `100% Passed` | ![Passed](https://img.shields.io/badge/pytest-passing-brightgreen?style=flat-square) |
 | 🚀 **Day-330** | [`day_330_token_bucket_limiter`](autonomous_lab/day_330_token_bucket_limiter) | High-Throughput Token Bucket Rate Limiter | `100% Passed` | ![Passed](https://img.shields.io/badge/pytest-passing-brightgreen?style=flat-square) |
-| 🚀 **Day-329** | [`day_329_async_pubsub_event_bus`](autonomous_lab/day_329_async_pubsub_event_bus) | Decoupled Async Pub-Sub Event Bus | `100% Passed` | ![Passed](https://img.shields.io/badge/pytest-passing-brightgreen?style=flat-square) |
 <!-- AUTONOMOUS_LAB_END -->
 
 ---
