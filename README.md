@@ -67,11 +67,11 @@ I architect and deliver production-grade software ecosystems from blank canvas t
 
 | Cycle | Architecture Module | Functional Specification | Test Proof | Status |
 | :--- | :--- | :--- | :---: | :---: |
+| 🚀 **Day-352** | [`day_352_consistent_hash_ring`](autonomous_lab/day_352_consistent_hash_ring) | Consistent Hashing Ring with Virtual Nodes | `100% Passed` | ![Passed](https://img.shields.io/badge/pytest-passing-brightgreen?style=flat-square) |
 | 🚀 **Day-351** | [`day_351_probabilistic_bloom_filter`](autonomous_lab/day_351_probabilistic_bloom_filter) | Space-Efficient Probabilistic Bloom Filter | `100% Passed` | ![Passed](https://img.shields.io/badge/pytest-passing-brightgreen?style=flat-square) |
 | 🚀 **Day-350** | [`day_350_jwt_claims_decoder`](autonomous_lab/day_350_jwt_claims_decoder) | Lightweight Zero-Dependency JWT Claims Decoder | `100% Passed` | ![Passed](https://img.shields.io/badge/pytest-passing-brightgreen?style=flat-square) |
 | 🚀 **Day-349** | [`day_349_exponential_backoff_retry`](autonomous_lab/day_349_exponential_backoff_retry) | Resilient Retry Engine with Full & Decorrelated Jitter | `100% Passed` | ![Passed](https://img.shields.io/badge/pytest-passing-brightgreen?style=flat-square) |
 | 🚀 **Day-348** | [`day_348_circuit_breaker`](autonomous_lab/day_348_circuit_breaker) | Fault-Tolerant Circuit Breaker State Machine | `100% Passed` | ![Passed](https://img.shields.io/badge/pytest-passing-brightgreen?style=flat-square) |
-| 🚀 **Day-347** | [`day_347_hmac_replay_sentinel`](autonomous_lab/day_347_hmac_replay_sentinel) | HMAC-SHA256 Webhook Verifier with Replay Protection | `100% Passed` | ![Passed](https://img.shields.io/badge/pytest-passing-brightgreen?style=flat-square) |
 <!-- AUTONOMOUS_LAB_END -->
 
 ---
