@@ -67,11 +67,11 @@ I architect and deliver production-grade software ecosystems from blank canvas t
 
 | Cycle | Architecture Module | Functional Specification | Test Proof | Status |
 | :--- | :--- | :--- | :---: | :---: |
+| 🚀 **Day-366** | [`day_366_probabilistic_bloom_filter`](autonomous_lab/day_366_probabilistic_bloom_filter) | Space-Efficient Probabilistic Bloom Filter | `100% Passed` | ![Passed](https://img.shields.io/badge/pytest-passing-brightgreen?style=flat-square) |
 | 🚀 **Day-365** | [`day_365_jwt_claims_decoder`](autonomous_lab/day_365_jwt_claims_decoder) | Lightweight Zero-Dependency JWT Claims Decoder | `100% Passed` | ![Passed](https://img.shields.io/badge/pytest-passing-brightgreen?style=flat-square) |
 | 🚀 **Day-364** | [`day_364_exponential_backoff_retry`](autonomous_lab/day_364_exponential_backoff_retry) | Resilient Retry Engine with Full & Decorrelated Jitter | `100% Passed` | ![Passed](https://img.shields.io/badge/pytest-passing-brightgreen?style=flat-square) |
 | 🚀 **Day-363** | [`day_363_circuit_breaker`](autonomous_lab/day_363_circuit_breaker) | Fault-Tolerant Circuit Breaker State Machine | `100% Passed` | ![Passed](https://img.shields.io/badge/pytest-passing-brightgreen?style=flat-square) |
 | 🚀 **Day-362** | [`day_362_hmac_replay_sentinel`](autonomous_lab/day_362_hmac_replay_sentinel) | HMAC-SHA256 Webhook Verifier with Replay Protection | `100% Passed` | ![Passed](https://img.shields.io/badge/pytest-passing-brightgreen?style=flat-square) |
-| 🚀 **Day-361** | [`day_361_lru_ttl_cache`](autonomous_lab/day_361_lru_ttl_cache) | Thread-Safe LRU Cache with Granular TTL Expiration | `100% Passed` | ![Passed](https://img.shields.io/badge/pytest-passing-brightgreen?style=flat-square) |
 <!-- AUTONOMOUS_LAB_END -->
 
 ---
